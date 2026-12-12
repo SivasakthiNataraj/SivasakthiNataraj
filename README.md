@@ -1,8 +1,22 @@
 <div align="center">
-  <img src="./assets/hero-hud.svg" alt="Sivasakthi Nataraj — Systems & XR HUD" width="100%" />
-</div>
 
-<p align="center">
+<!-- Header Typing HUD -->
+<a href="https://github.com/SivasakthiNataraj">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1200&color=8ED5FF&background=171C2000&center=true&vCenter=true&width=920&height=64&lines=SYSTEM_ONLINE+%2F%2F+XR+%26+AI+ENGINEER;Sivasakthi+Nataraj+%E2%80%94+Systems+%26+Spatial+Computing;6%2B+Years+Engineering+Real-Time+3D+%26+Edge+Vision" alt="Sivasakthi Nataraj — Systems & XR HUD" />
+</a>
+
+<h1>Sivasakthi Nataraj</h1>
+
+<p>
+  <strong>XR &amp; Spatial Computing Engineer | Computer Vision &amp; Systems Tooling Developer</strong><br/>
+  <sub>6+ Years Engineering Real-Time 3D, Edge Vision &amp; Zero-Dependency Automation systems operating at peak performance and hardware limits.</sub>
+</p>
+
+<p>
+  <code>NODE: US-EAST-SRV04</code> · <code>STATUS: ALL_SYSTEMS_OPERATIONAL</code> · <code>LATENCY: 14MS</code>
+</p>
+
+<p>
   <a href="https://github.com/SivasakthiNataraj">
     <img src="https://img.shields.io/badge/GitHub-SivasakthiNataraj-1b2024?style=for-the-badge&logo=github&logoColor=8ed5ff" alt="GitHub" />
   </a>
@@ -10,12 +24,14 @@
     <img src="https://img.shields.io/badge/Portfolio-EN%20%2F%20%E6%97%A5%E6%9C%AC%E8%AA%9E-1b2024?style=for-the-badge&logo=googletranslate&logoColor=8ed5ff" alt="Portfolio EN/JA" />
   </a>
   <a href="https://www.linkedin.com/in/sivasakthi-nataraj/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-1b2024?style=for-the-badge&logo=linkedin&logoColor=8ed5ff" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Sivasakthi_Nataraj-1b2024?style=for-the-badge&logo=linkedin&logoColor=8ed5ff" alt="LinkedIn" />
   </a>
-  <a href="mailto:contact@sivasakthi.dev">
-    <img src="https://img.shields.io/badge/Contact-Direct_Dispatch-1b2024?style=for-the-badge&logo=gmail&logoColor=4de082" alt="Contact" />
+  <a href="mailto:sivasakthinataraj@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-Email_Dispatch-1b2024?style=for-the-badge&logo=gmail&logoColor=4de082" alt="Contact" />
   </a>
 </p>
+
+</div>
 
 ---
 
@@ -31,26 +47,30 @@
         </tr>
         <tr>
           <td><strong><code>SYSTEMS</code></strong></td>
-          <td><code>Rust</code> · <code>C#</code> · <code>Python</code> · <code>C++</code> · <code>TypeScript</code></td>
+          <td>
+            <code>Rust</code> · <code>C#</code> · <code>Python</code> · <code>C++</code> · <code>TypeScript</code>
+          </td>
         </tr>
         <tr>
           <td><strong><code>AI / VISION</code></strong></td>
-          <td><code>Unity Sentis</code> · <code>ONNX</code> · <code>YOLO</code> · <code>OpenCV</code></td>
+          <td>
+            <code>Unity Sentis</code> · <code>ONNX</code> · <code>YOLO</code> · <code>OpenCV</code>
+          </td>
         </tr>
         <tr>
           <td><strong><code>LANGUAGES</code></strong></td>
           <td>English (Native), Tamil (Native), Japanese (Conversational)</td>
         </tr>
         <tr>
-          <td><strong><code>STATUS</code></strong></td>
-          <td><code>ALL_SYSTEMS_OPERATIONAL</code> · <code>LATENCY: 14MS</code></td>
+          <td><strong><code>TELEMETRY</code></strong></td>
+          <td><code>ALL_SYSTEMS_OPERATIONAL</code> · <code>UPTIME: 99.98%</code></td>
         </tr>
       </table>
     </td>
     <td width="46%" valign="top">
 
 ```rust
-// engineer_spec.rs
+// engineer_spec.rs  |  RUSTC 1.75.0  |  UTF-8
 pub struct SivasakthiNataraj {
     handle: &str,
     experience_years: u8,
