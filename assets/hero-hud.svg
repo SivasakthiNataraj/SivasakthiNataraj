@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 290" width="1100" height="290" role="img" aria-label="Sivasakthi Nataraj - XR and Spatial Computing Engineer">
+  <defs>
+    <pattern id="dot-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="1098" height="288" rx="14" fill="#171c20" stroke="#3e484f" stroke-width="1.5" />
+  <rect x="1" y="1" width="1098" height="288" rx="14" fill="url(#dot-grid)" />
+
+  <!-- Top Status Pill -->
+  <rect x="36" y="26" width="295" height="28" rx="14" fill="#1b2024" stroke="#3e484f" stroke-width="1" />
+  <circle cx="54" cy="40" r="4" fill="#4de082">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="68" y="44" fill="#4de082" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">
+    SYSTEM_ONLINE // XR &amp; AI ENGINEER
+  </text>
+
+  <!-- Top Right Node -->
+  <text x="1044" y="44" text-anchor="end" fill="#bdc8d1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+    NODE: US-EAST-SRV04
+  </text>
+  <circle cx="1058" cy="40" r="4" fill="#38bdf8" />
+
+  <!-- Headline & Role -->
+  <text x="36" y="114" fill="#dee3e8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700" letter-spacing="-0.5">
+    Sivasakthi Nataraj
+  </text>
+  <text x="36" y="152" fill="#8ed5ff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17.5" font-weight="600">
+    XR &amp; Spatial Computing Engineer | Computer Vision &amp; Systems Tooling Developer
+  </text>
+
+  <!-- Summary -->
+  <text x="36" y="188" fill="#bdc8d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
+    6+ Years Engineering Real-Time 3D, Edge Vision &amp; Zero-Dependency Automation systems operating at peak
+  </text>
+  <text x="36" y="210" fill="#bdc8d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
+    performance and hardware limits.
+  </text>
+
+  <!-- Divider & Terminal Prompt Footer -->
+  <line x1="36" y1="236" x2="1064" y2="236" stroke="#3e484f" stroke-width="1" />
+  <text x="36" y="266" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    <tspan fill="#8ed5ff" font-weight="700">siva@node04:~$</tspan>
+    <tspan fill="#dee3e8"> ./hud --profile --spatial-xr</tspan>
+    <tspan fill="#4de082">   [STATUS: ALL_SYSTEMS_OPERATIONAL · LATENCY: 14MS]</tspan>
+  </text>
+</svg>

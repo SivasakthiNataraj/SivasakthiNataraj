@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 190" width="1100" height="190" role="img" aria-label="Language Distribution and Node Telemetry">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="24" y="54" width="490" height="12" rx="6" />
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: Top Languages Distribution -->
+  <rect x="1" y="1" width="536" height="188" rx="12" fill="#1b2024" stroke="#3e484f" stroke-width="1.5" />
+  <text x="24" y="34" fill="#bdc8d1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">
+    TOP LANGUAGES DISTRIBUTION
+  </text>
+  <text x="514" y="34" text-anchor="end" fill="#8ed5ff" font-family="'JetBrains Mono', monospace" font-size="11.5">
+    AGGREGATED
+  </text>
+
+  <!-- Stacked Bar -->
+  <rect x="24" y="54" width="490" height="12" rx="6" fill="#0a0f12" />
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="24" y="54" width="171.5" height="12" fill="#8ed5ff" />
+    <rect x="195.5" y="54" width="122.5" height="12" fill="#4de082" />
+    <rect x="318" y="54" width="98" height="12" fill="#ffbf9e" />
+    <rect x="416" y="54" width="58.8" height="12" fill="#7bd0ff" />
+    <rect x="474.8" y="54" width="39.2" height="12" fill="#6b7a86" />
+  </g>
+
+  <!-- Language Legend Row 1 -->
+  <rect x="24" y="88" width="10" height="10" rx="2" fill="#8ed5ff" />
+  <text x="40" y="97" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="12">C# <tspan fill="#8ed5ff">35%</tspan></text>
+
+  <rect x="148" y="88" width="10" height="10" rx="2" fill="#4de082" />
+  <text x="164" y="97" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="12">Rust <tspan fill="#4de082">25%</tspan></text>
+
+  <rect x="282" y="88" width="10" height="10" rx="2" fill="#ffbf9e" />
+  <text x="298" y="97" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="12">Python <tspan fill="#ffbf9e">20%</tspan></text>
+
+  <!-- Language Legend Row 2 -->
+  <rect x="24" y="114" width="10" height="10" rx="2" fill="#7bd0ff" />
+  <text x="40" y="123" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="12">TypeScript <tspan fill="#7bd0ff">12%</tspan></text>
+
+  <rect x="184" y="114" width="10" height="10" rx="2" fill="#6b7a86" />
+  <text x="200" y="123" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="12">C++ <tspan fill="#bdc8d1">8%</tspan></text>
+
+  <!-- Left Footer -->
+  <line x1="24" y1="146" x2="514" y2="146" stroke="#3e484f" stroke-width="1" />
+  <text x="24" y="168" fill="#bdc8d1" font-family="'JetBrains Mono', monospace" font-size="10.5">TOTAL REPOS: 42</text>
+  <text x="514" y="168" text-anchor="end" fill="#bdc8d1" font-family="'JetBrains Mono', monospace" font-size="10.5">INDEXED: TODAY</text>
+
+  <!-- Right Card: Node Telemetry & Hardware Utilization -->
+  <rect x="563" y="1" width="536" height="188" rx="12" fill="#1b2024" stroke="#3e484f" stroke-width="1.5" />
+  <text x="586" y="34" fill="#bdc8d1" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600">
+    NODE TELEMETRY &amp; HEALTH
+  </text>
+  <text x="1076" y="34" text-anchor="end" fill="#4de082" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600">
+    ONLINE
+  </text>
+
+  <!-- CPU -->
+  <text x="586" y="62" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="11.5">Spatial Runtime (OpenXR / Unity)</text>
+  <text x="1076" y="62" text-anchor="end" fill="#8ed5ff" font-family="'JetBrains Mono', monospace" font-size="11.5">90 FPS</text>
+  <rect x="586" y="69" width="490" height="7" rx="3.5" fill="#0a0f12" />
+  <rect x="586" y="69" width="440" height="7" rx="3.5" fill="#8ed5ff" />
+
+  <!-- Edge Vision -->
+  <text x="586" y="96" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="11.5">Edge Vision Inference (ONNX / Sentis)</text>
+  <text x="1076" y="96" text-anchor="end" fill="#4de082" font-family="'JetBrains Mono', monospace" font-size="11.5">4.2 ms</text>
+  <rect x="586" y="103" width="490" height="7" rx="3.5" fill="#0a0f12" />
+  <rect x="586" y="103" width="320" height="7" rx="3.5" fill="#4de082" />
+
+  <!-- Tooling -->
+  <text x="586" y="130" fill="#dee3e8" font-family="'JetBrains Mono', monospace" font-size="11.5">Systems CLI Throughput (Rust / BLAKE3)</text>
+  <text x="1076" y="130" text-anchor="end" fill="#ffbf9e" font-family="'JetBrains Mono', monospace" font-size="11.5">3.8 GB/s</text>
+  <rect x="586" y="137" width="490" height="7" rx="3.5" fill="#0a0f12" />
+  <rect x="586" y="137" width="410" height="7" rx="3.5" fill="#ffbf9e" />
+
+  <!-- Right Footer -->
+  <line x1="586" y1="156" x2="1076" y2="156" stroke="#3e484f" stroke-width="1" />
+  <text x="586" y="174" fill="#bdc8d1" font-family="'JetBrains Mono', monospace" font-size="10.5">ACTIVE BRANCHES: 14</text>
+  <text x="1076" y="174" text-anchor="end" fill="#bdc8d1" font-family="'JetBrains Mono', monospace" font-size="10.5">UPTIME: 99.98%</text>
+</svg>
