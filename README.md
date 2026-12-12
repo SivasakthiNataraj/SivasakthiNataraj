@@ -90,3 +90,50 @@ impl SivasakthiNataraj {
         }
     }
 }
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33.3%" valign="top">
+<sub><code>ENTERPRISE PORTAL</code></sub>
+<h4>NissanHub</h4>
+<p>Enterprise operations and telemetry management portal with real-time analytics dashboards and robust backend API integrations.</p>
+<code>Next.js</code> · <code>TypeScript</code> · <code>.NET</code>
+</td>
+<td width="33.3%" valign="top">
+<sub><code>MIXED REALITY</code></sub>
+<h4>MR EV Safety Simulator</h4>
+<p>Immersive mixed reality training simulator for electric vehicle maintenance protocols and high-voltage safety procedures.</p>
+<code>Unity</code> · <code>Meta XR SDK</code> · <code>Netcode</code>
+</td>
+<td width="33.3%" valign="top">
+<sub><code>INDUSTRIAL VR</code></sub>
+<h4>VR Assembly &amp; Lab Platform</h4>
+<p>Virtual reality simulation workspace for engineering design review, component assembly, and precision hardware testing.</p>
+<code>Unity</code> · <code>OpenXR</code> · <code>MRTK</code>
+</td>
+</tr>
+<tr>
+<td width="33.3%" valign="top">
+<sub><code>SPATIAL AR</code></sub>
+<h4>ARrive</h4>
+<p>Spatial augmented reality navigation and asset inspection utility optimized for mobile hardware and real-time world tracking.</p>
+<code>Unity</code> · <code>ARCore</code> · <code>URP</code>
+</td>
+<td width="33.3%" valign="top">
+<sub><code>SYSTEMS TOOLING</code></sub>
+<h4>Local-First VCS CLI</h4>
+<p>Lightning-fast local version control CLI utility built in Rust with SharePoint REST synchronization capabilities.</p>
+<code>Rust</code> · <code>.NET C#</code> · <code>SharePoint REST</code>
+</td>
+<td width="33.3%" valign="top">
+<sub><code>DESKTOP AUTOMATION</code></sub>
+<h4>Doc-to-Asset Pipeline</h4>
+<p>Zero-dependency automated document parser and 3D asset generation pipeline for technical documentation management.</p>
+<code>Python</code> · <code>win32com</code> · <code>PyInstaller</code>
+</td>
+</tr>
+</table>
