@@ -1,50 +1,188 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 290" width="1100" height="290" role="img" aria-label="Sivasakthi Nataraj - XR and Spatial Computing Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Sivasakthi Nataraj — XR Developer, Unity Engineer, Software Developer</title>
+  <desc id="desc">Animated banner with a rotating holographic reticle, a wireframe cube, a perspective grid floor and a typing line cycling through roles.</desc>
+
   <defs>
-    <pattern id="dot-grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#38bdf8" opacity="0.14" />
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset="1" stop-color="#0D1525"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="960" cy="190" r="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorFade" x1="0" y1="330" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".9"/>
+    </linearGradient>
+    <mask id="floorMask"><rect x="0" y="330" width="1200" height="70" fill="url(#floorFade)"/></mask>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity=".35"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="790" y="30" width="340" height="320"/></clipPath>
+
+    <clipPath id="t0"><rect x="88" y="244" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;368;368;0;0" keyTimes="0;.002;.082;.202;.237;1"/></rect></clipPath>
+    <clipPath id="t1"><rect x="88" y="244" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;323;323;0;0" keyTimes="0;.252;.332;.452;.487;1"/></rect></clipPath>
+    <clipPath id="t2"><rect x="88" y="244" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;257;257;0;0" keyTimes="0;.502;.582;.702;.737;1"/></rect></clipPath>
+    <clipPath id="t3"><rect x="88" y="244" height="28" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;334;334;0;0" keyTimes="0;.752;.832;.952;.987;1"/></rect></clipPath>
   </defs>
 
-  <!-- Card Container -->
-  <rect x="1" y="1" width="1098" height="288" rx="14" fill="#171c20" stroke="#3e484f" stroke-width="1.5" />
-  <rect x="1" y="1" width="1098" height="288" rx="14" fill="url(#dot-grid)" />
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace}
+    .sans{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Ubuntu,"Helvetica Neue",Arial,sans-serif}
 
-  <!-- Top Status Pill -->
-  <rect x="36" y="26" width="295" height="28" rx="14" fill="#1b2024" stroke="#3e484f" stroke-width="1" />
-  <circle cx="54" cy="40" r="4" fill="#4de082">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
-  </circle>
-  <text x="68" y="44" fill="#4de082" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">
-    SYSTEM_ONLINE // XR &amp; AI ENGINEER
-  </text>
+    .fade-in{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}.d5{animation-delay:.9s}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-  <!-- Top Right Node -->
-  <text x="1044" y="44" text-anchor="end" fill="#bdc8d1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
-    NODE: US-EAST-SRV04
-  </text>
-  <circle cx="1058" cy="40" r="4" fill="#38bdf8" />
+    .spin, .spin-rev, .float, .pulse{transform-box:fill-box;transform-origin:center}
+    .spin{animation:spin 24s linear infinite}
+    .spin-rev{animation:spin 36s linear infinite reverse}
+    @keyframes spin{to{transform:rotate(360deg)}}
 
-  <!-- Headline & Role -->
-  <text x="36" y="114" fill="#dee3e8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700" letter-spacing="-0.5">
-    Sivasakthi Nataraj
-  </text>
-  <text x="36" y="152" fill="#8ed5ff" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17.5" font-weight="600">
-    XR &amp; Spatial Computing Engineer | Computer Vision &amp; Systems Tooling Developer
-  </text>
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}
 
-  <!-- Summary -->
-  <text x="36" y="188" fill="#bdc8d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-    6+ Years Engineering Real-Time 3D, Edge Vision &amp; Zero-Dependency Automation systems operating at peak
-  </text>
-  <text x="36" y="210" fill="#bdc8d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-    performance and hardware limits.
-  </text>
+    .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.8s .6s ease-out forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
 
-  <!-- Divider & Terminal Prompt Footer -->
-  <line x1="36" y1="236" x2="1064" y2="236" stroke="#3e484f" stroke-width="1" />
-  <text x="36" y="266" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
-    <tspan fill="#8ed5ff" font-weight="700">siva@node04:~$</tspan>
-    <tspan fill="#dee3e8"> ./hud --profile --spatial-xr</tspan>
-    <tspan fill="#4de082">   [STATUS: ALL_SYSTEMS_OPERATIONAL · LATENCY: 14MS]</tspan>
-  </text>
+    .floor{animation:floor 1.6s linear infinite}
+    @keyframes floor{to{transform:translateY(14px)}}
+
+    .scan{animation:scan 4.5s ease-in-out infinite}
+    @keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(300px);opacity:0}}
+
+    .blink{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+
+    .pulse{animation:pulse 2s ease-out infinite}
+    @keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+
+    .p{animation:drift 7s linear infinite;opacity:0}
+    @keyframes drift{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
+
+    .flicker{animation:flicker 3s steps(1) infinite}
+    @keyframes flicker{0%,100%{opacity:1}47%{opacity:.35}49%{opacity:1}73%{opacity:.5}75%{opacity:1}}
+
+    @media (prefers-reduced-motion: reduce){
+      *{animation:none !important}
+      .fade-in,.p{opacity:1}
+      .draw{stroke-dashoffset:0}
+    }
+  </style>
+
+  <rect width="1200" height="400" rx="18" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="1199" height="399" rx="17.5" fill="none" stroke="#23344D"/>
+
+  <!-- perspective grid floor -->
+  <g mask="url(#floorMask)" stroke="#38BDF8" stroke-opacity=".35" stroke-width="1">
+    <g>
+      <line x1="960" y1="330" x2="-660" y2="400"/><line x1="960" y1="330" x2="-360" y2="400"/>
+      <line x1="960" y1="330" x2="-60" y2="400"/><line x1="960" y1="330" x2="240" y2="400"/>
+      <line x1="960" y1="330" x2="540" y2="400"/><line x1="960" y1="330" x2="840" y2="400"/>
+      <line x1="960" y1="330" x2="1080" y2="400"/><line x1="960" y1="330" x2="1380" y2="400"/>
+      <line x1="960" y1="330" x2="1680" y2="400"/><line x1="960" y1="330" x2="1980" y2="400"/>
+    </g>
+    <g class="floor">
+      <line x1="0" y1="330" x2="1200" y2="330"/><line x1="0" y1="344" x2="1200" y2="344"/>
+      <line x1="0" y1="358" x2="1200" y2="358"/><line x1="0" y1="372" x2="1200" y2="372"/>
+      <line x1="0" y1="386" x2="1200" y2="386"/><line x1="0" y1="400" x2="1200" y2="400"/>
+    </g>
+  </g>
+
+  <!-- top HUD bar -->
+  <g class="mono fade-in" font-size="11" letter-spacing="1.6" fill="#94A3B8">
+    <text x="64" y="52">SIVASAKTHINATARAJ <tspan fill="#38BDF8">/</tspan> README.md</text>
+  </g>
+
+  <!-- left copy -->
+  <text class="mono fade-in d1" x="64" y="112" font-size="13" letter-spacing="3" fill="#38BDF8">HELLO, WORLD!</text>
+
+  <text class="sans fade-in d2" x="62" y="170" font-size="46" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Hi, I&#8217;m <tspan fill="#38BDF8">Sivasakthi Nataraj</tspan></text>
+
+  <text class="mono fade-in d3" x="64" y="210" font-size="13" fill="#94A3B8" letter-spacing=".5">XR Developer <tspan fill="#23344D">|</tspan> Unity Engineer <tspan fill="#23344D">|</tspan> Software Developer</text>
+
+  <g class="mono fade-in d4" font-size="18" font-weight="500" fill="#38BDF8">
+    <text x="64" y="264" fill="#14B8A6">&gt;</text>
+    <text x="88" y="264" clip-path="url(#t0)">Building Immersive XR Experiences</text>
+    <text x="88" y="264" clip-path="url(#t1)">Unity Developer | C# Engineer</text>
+    <text x="88" y="264" clip-path="url(#t2)">AR / VR / MR Enthusiast</text>
+    <text x="88" y="264" clip-path="url(#t3)">Exploring Computer Vision &amp; AI</text>
+    <g class="blink">
+      <rect y="248" width="10" height="21" fill="#38BDF8" x="88">
+        <animate attributeName="x" dur="12s" repeatCount="indefinite"
+          values="88;88;458;458;88;88;88;413;413;88;88;88;347;347;88;88;88;424;424;88;88"
+          keyTimes="0;.002;.082;.202;.237;.252;.252;.332;.452;.487;.502;.502;.582;.702;.737;.752;.752;.832;.952;.987;1"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- status pill -->
+  <g class="fade-in d5">
+    <rect x="64" y="292" width="264" height="28" rx="14" fill="#0D1525" stroke="#23344D"/>
+    <circle cx="82" cy="306" r="4" fill="#14B8A6"/>
+    <circle class="pulse" cx="82" cy="306" r="4" fill="none" stroke="#14B8A6"/>
+    <text class="mono" x="94" y="310" font-size="10.5" letter-spacing="1.4" fill="#14B8A6">AVAILABLE FOR COLLABORATION</text>
+  </g>
+
+  <!-- right: holographic reticle -->
+  <circle cx="960" cy="190" r="230" fill="url(#halo)"/>
+
+  <g stroke="#38BDF8" fill="none">
+    <g class="spin-rev">
+      <circle cx="960" cy="190" r="150" stroke-opacity=".25"/>
+      <path d="M960 36v10M960 334v10M806 190h10M1104 190h10" stroke-opacity=".7"/>
+      <circle cx="960" cy="190" r="156" stroke-opacity=".35" stroke-dasharray="2 10"/>
+    </g>
+    <g class="spin">
+      <circle cx="960" cy="190" r="118" stroke-opacity=".5" stroke-dasharray="60 18 8 18"/>
+      <circle cx="1078" cy="190" r="5" fill="#0D1525" stroke="#38BDF8"/>
+      <circle cx="842" cy="190" r="3" fill="#14B8A6" stroke="none"/>
+      <circle cx="960" cy="72" r="3" fill="#38BDF8" stroke="none"/>
+    </g>
+    <circle cx="960" cy="190" r="86" stroke-opacity=".15"/>
+  </g>
+
+  <!-- wireframe cube -->
+  <g class="float">
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M960 194 960 254M960 194 908 164M960 194 1012 164" stroke="#38BDF8" stroke-opacity=".3" stroke-dasharray="3 5"/>
+      <path class="draw" d="M960 124 1012 154 1012 214 960 244 908 214 908 154Z" stroke="#38BDF8" stroke-width="2"/>
+      <path class="draw" d="M908 154 960 184 1012 154M960 184 960 244" stroke="#38BDF8" stroke-width="2"/>
+      <path d="M960 124 1012 154 960 184 908 154Z" fill="#38BDF8" fill-opacity=".08" stroke="none"/>
+    </g>
+    <g fill="#F1F5F9">
+      <circle cx="960" cy="124" r="2.5"/><circle cx="1012" cy="154" r="2.5"/><circle cx="1012" cy="214" r="2.5"/>
+      <circle cx="960" cy="244" r="2.5"/><circle cx="908" cy="214" r="2.5"/><circle cx="908" cy="154" r="2.5"/>
+      <circle cx="960" cy="184" r="2.5" fill="#14B8A6"/>
+    </g>
+  </g>
+
+  <!-- scan line over the reticle panel -->
+  <g clip-path="url(#panel)">
+    <rect class="scan" x="790" y="10" width="340" height="40" fill="url(#scan)"/>
+  </g>
+
+  <!-- particles -->
+  <g fill="#38BDF8">
+    <circle class="p" cx="860" cy="300" r="1.6" style="animation-delay:0s"/>
+    <circle class="p" cx="1050" cy="310" r="1.2" style="animation-delay:1.4s"/>
+    <circle class="p" cx="930" cy="320" r="1.8" style="animation-delay:2.6s"/>
+    <circle class="p" cx="1100" cy="290" r="1.4" style="animation-delay:3.8s"/>
+    <circle class="p" cx="990" cy="315" r="1.2" style="animation-delay:5s"/>
+    <circle class="p" cx="820" cy="280" r="1.4" style="animation-delay:6s" fill="#14B8A6"/>
+  </g>
+
+  <!-- HUD corner brackets + readouts -->
+  <g stroke="#38BDF8" stroke-width="1.5" fill="none" stroke-opacity=".8">
+    <path d="M796 52v-16h16M1124 52v-16h-16M796 328v16h16M1124 328v16h-16"/>
+  </g>
+  <g class="mono" font-size="10" letter-spacing="1.4" fill="#94A3B8">
+    <text x="812" y="66">TRACKING <tspan fill="#14B8A6">6DOF</tspan></text>
+    <text x="1108" y="66" text-anchor="end" class="flicker">FPS <tspan fill="#38BDF8">90</tspan></text>
+    <text x="812" y="322">UNITY · C# · META XR</text>
+    <text x="1108" y="322" text-anchor="end">SPATIAL_ANCHOR <tspan fill="#38BDF8">OK</tspan></text>
+  </g>
 </svg>
